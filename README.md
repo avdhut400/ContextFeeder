@@ -5,7 +5,123 @@
 **ContextFeeder** is an LLM context-feeding application designed to solve context loss in Large Language Models (LLMs). It organizes, stores, and retrieves relevant information from previous conversations to provide meaningful context to AI models.
 
 ---
+## 🚀 Installation & Setup
 
+### Prerequisites
+
+Make sure you have installed:
+
+- Node.js (LTS)
+- npm
+- MongoDB (Local MongoDB or MongoDB Atlas)
+- Git
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/avdhut400/ContextFeeder.git
+```
+
+```bash
+cd ContextFeeder
+```
+
+### 2. Install Dependencies
+
+Install root dependencies:
+
+```bash
+npm install
+```
+
+Install backend dependencies:
+
+```bash
+npm install --prefix server
+```
+
+Install frontend dependencies:
+
+```bash
+npm install --prefix client
+```
+
+### 3. Configure Environment Variables
+
+Create a `.env` file inside the `server` directory.
+
+Copy the example configuration:
+
+```bash
+```
+
+For Windows PowerShell:
+
+```powershell
+Copy-Item server/.env.example server/.env
+```
+
+Update `server/.env` with your configuration:
+
+```env
+PORT=5000
+
+MONGO_URI=your_mongodb_connection_string
+
+GEMINI_API_KEY=your_gemini_api_key
+GEMINI_MODEL=gemini-2.5-flash
+
+JWT_SECRET=your_long_random_secret
+
+CLIENT_URL=http://localhost:5173
+
+NODE_ENV=development
+```
+
+**Important:** Replace the placeholder values with your own configuration. Never upload your `.env` file or expose API keys and database credentials on GitHub.
+
+### 4. Run the Application
+
+From the project root directory, execute:
+
+```bash
+npm run dev
+```
+
+This command starts both the frontend and backend development servers concurrently.
+
+### 5. Access the Application
+
+Open your browser:
+
+**Frontend:**
+```text
+http://localhost:5173
+```
+
+**Backend:**
+```text
+http://localhost:5000
+```
+
+### 6. Stop the Application
+
+Press:
+
+```text
+Ctrl + C
+```
+
+in the terminal to stop the development servers.
+
+---
+
+## 🧪 Testing
+
+- Use Postman to test backend API endpoints.
+- Verify API responses and HTTP status codes.
+- Check MongoDB database operations.
+- Test the major application workflows through the frontend.
 ## 🚨 Problem Statement
 
 Large Language Models often struggle to maintain continuity across multiple conversations. Due to limited context windows and the lack of persistent conversational memory, users frequently need to repeat information and provide the same context again.
