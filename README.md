@@ -36,6 +36,27 @@ Instead of repeatedly providing the same information, users can retrieve previou
 - **LLM Integration:** Designed to provide relevant context to language models.
 
 ---
+---
+### AI Development Experience – Code0
+
+Code0 VS Code Extension was used as an AI-assisted development tool during the development of ContextFeeder.
+
+Development Activities
+
+Application Understanding: Used Code0 to understand the existing project structure and identify the responsibilities of different components.
+
+Frontend Development: Used Code0 assistance while developing React components and improving the user interface.
+
+Backend API Development: Used Code0 to assist with Express.js API implementation and backend code organization.
+
+Database Integration: Used Code0 to assist with MongoDB model integration and database operations.
+
+Debugging and Refactoring: Used Code0 to investigate errors, review implementation and improve code readability.
+
+Independent Verification
+
+AI-assisted code was reviewed and tested independently. API responses, database operations and major application workflows were checked to verify the implementation.
+---
 
 ---
 ### Scrrenshot
@@ -48,6 +69,7 @@ Instead of repeatedly providing the same information, users can retrieve previou
 <img width="1920" height="912" alt="SnapPage_2026-12-21_09-14-54" src="https://github.com/user-attachments/assets/fa87f36a-5cd6-45de-91e2-e72520f51c79" />
 <img width="1920" height="912" alt="SnapPage_2026-12-21_09-15-14" src="https://github.com/user-attachments/assets/614d9813-a176-45c2-8d4c-e512faa6c0b9" />
 
+---
 
 ## 🏗️ System Architecture
 
