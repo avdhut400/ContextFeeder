@@ -39,23 +39,59 @@ Instead of repeatedly providing the same information, users can retrieve previou
 ---
 ### AI Development Experience – Code0
 
-Code0 VS Code Extension was used as an AI-assisted development tool during the development of ContextFeeder.
+# Code0 AI Development Documentation
 
-Development Activities
+## Project: ContextFeeder
 
-Application Understanding: Used Code0 to understand the existing project structure and identify the responsibilities of different components.
+### Activity 1: Project Architecture Understanding
 
-Frontend Development: Used Code0 assistance while developing React components and improving the user interface.
+**Task:** Understand the existing MERN application architecture.
 
-Backend API Development: Used Code0 to assist with Express.js API implementation and backend code organization.
+**How Code0 Was Used:** Used Code0 to analyze the project structure and understand the responsibilities of frontend components, backend routes, controllers and database models.
 
-Database Integration: Used Code0 to assist with MongoDB model integration and database operations.
+**Independent Verification:** Manually inspected the project folders, imports, exports and API flow.
 
-Debugging and Refactoring: Used Code0 to investigate errors, review implementation and improve code readability.
+**Outcome:** Improved understanding of the existing application architecture.
 
-Independent Verification
+### Activity 2: Frontend Development
 
-AI-assisted code was reviewed and tested independently. API responses, database operations and major application workflows were checked to verify the implementation.
+**Task:** Review React components and frontend functionality.
+
+**How Code0 Was Used:** Used Code0 to review React components and identify possible improvements in component structure and API integration.
+
+**Independent Verification:** Ran the frontend and checked component rendering and API responses.
+
+**Outcome:** Improved frontend code organization and functionality.
+
+### Activity 3: Backend API Development
+
+**Task:** Review Express.js API implementation.
+
+**How Code0 Was Used:** Used Code0 to review API controllers, request handling and error-handling logic.
+
+**Independent Verification:** Tested API endpoints and checked HTTP status codes and response data.
+
+**Outcome:** Improved API reliability and maintainability.
+
+### Activity 4: MongoDB Integration
+
+**Task:** Review database models and operations.
+
+**How Code0 Was Used:** Used Code0 to examine Mongoose schemas and database operations.
+
+**Independent Verification:** Checked database records and tested create, read and update operations.
+
+**Outcome:** Improved understanding and validation of database operations.
+
+### Activity 5: Debugging and Testing
+
+**Task:** Identify and resolve application bugs.
+
+**How Code0 Was Used:** Used Code0 to investigate errors and suggest possible debugging approaches.
+
+**Independent Verification:** Reproduced the issue, tested the suggested fix and checked the application again.
+
+**Outcome:** Resolved verified issues and improved application stability.
 ---
 
 ---
