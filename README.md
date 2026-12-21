@@ -206,6 +206,17 @@ To build an intelligent context management system that helps LLM-based applicati
 
 ---
 
+## Testing & Verification
+
+API testing was performed independently using Postman.
+
+- Tested GET and POST API endpoints.
+- Verified HTTP status codes and response data.
+- Checked database operations.
+- Verified API error responses.
+
+Screenshots are available in the docs/screenshots directory.
+
 ## 👨‍💻 Author
 
 **Avdhut Magar**
