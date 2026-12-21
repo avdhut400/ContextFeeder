@@ -215,7 +215,9 @@ API testing was performed independently using Postman.
 - Checked database operations.
 - Verified API error responses.
 
-Screenshots are available in the docs/screenshots directory.
+<img width="1280" height="960" alt="WhatsApp Image 2026-12-21 at 10 13 11 AM" src="https://github.com/user-attachments/assets/a42007e0-c907-4987-abe8-c7261d26ce44" />
+<img width="1280" height="960" alt="WhatsApp Image 2026-12-21 at 10 13 16 AM" src="https://github.com/user-attachments/assets/db851ebc-640d-4903-aee5-dcf5b54925c7" />
+
 
 ## 👨‍💻 Author
 
