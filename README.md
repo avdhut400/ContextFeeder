@@ -91,6 +91,11 @@ Instead of repeatedly providing the same information, users can retrieve previou
 
 **Independent Verification:** Reproduced the issue, tested the suggested fix and checked the application again.
 
+<img width="1280" height="960" alt="WhatsApp Image 2026-12-21 at 10 05 00 AM" src="https://github.com/user-attachments/assets/f4a0ab99-d788-4c89-adde-e9f99891b94f" />
+<img width="1280" height="960" alt="WhatsApp Image 2026-12-21 at 10 04 51 AM" src="https://github.com/user-attachments/assets/31206da3-a463-419c-9297-07153d972e29" />
+<img width="1280" height="960" alt="WhatsApp Image 2026-12-21 at 10 04 46 AM" src="https://github.com/user-attachments/assets/c688ee79-1a65-4ebd-845e-0bbc6ba94b9f" />
+<img width="1280" height="960" alt="WhatsApp Image 2026-12-21 at 10 04 38 AM" src="https://github.com/user-attachments/assets/edd6a71a-99fb-461b-a44a-7154aad3e246" />
+
 **Outcome:** Resolved verified issues and improved application stability.
 ---
 
