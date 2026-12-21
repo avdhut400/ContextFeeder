@@ -1,0 +1,22 @@
+$kind: http-request
+name: ""
+url: http://localhost:5000/api/export
+method: POST
+headers:
+  Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZiMjkyMjFlYTQ1MThlZjY2NGYyYWM1ZiIsImlhdCI6MTc5Nzg1Nzg1MSwiZXhwIjoxNzk4NDYyNjUxfQ.PlvjD2dRexifFudUKSm15NtXex7Hur5LCMqHBQfK-ug
+body:
+  type: json
+  content: "{\r
+
+    \  \"memoryIds\": [\r
+
+    \    \"6b292ed91c49a8c5beedcf93\",\r
+
+    \    \"6b292ed91c49a8c5beedcf94\"\r
+
+    \  ],\r
+
+    \  \"format\": \"docx\"\r
+
+    }"
+order: 1000
