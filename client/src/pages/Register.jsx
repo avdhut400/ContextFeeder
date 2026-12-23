@@ -1,4 +1,3 @@
-
 import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 
@@ -10,12 +9,12 @@ import {
   Eye,
   EyeOff,
   ArrowRight,
-  Sparkles,
   ShieldCheck,
   Network
 } from "lucide-react";
 
 import { useAuth } from "../context/AuthContext.jsx";
+import "./Auth.css";
 
 export default function Register() {
   const { register } = useAuth();
@@ -62,7 +61,7 @@ export default function Register() {
   };
 
   return (
-    <main className="auth-page">
+    <main className="auth-page auth-v2">
 
       <div className="auth-brand">
         <div className="auth-brand-icon">
@@ -78,17 +77,14 @@ export default function Register() {
       <section className="auth-container">
 
         <div className="auth-visual">
-          <div className="auth-visual-glow" />
-
           <span className="auth-eyebrow">
-            <Sparkles size={15} />
             BUILD YOUR KNOWLEDGE SPACE
           </span>
 
           <h1>
-            Create your
+            Keep what your AI
             <br />
-            <span>memory universe.</span>
+            <span>conversations teach you.</span>
           </h1>
 
           <p>
@@ -106,12 +102,6 @@ export default function Register() {
             <Network size={20} />
             <span>Visualize connected knowledge</span>
           </div>
-
-          <div className="auth-decoration">
-            <div className="auth-orbit orbit-one" />
-            <div className="auth-orbit orbit-two" />
-            <Brain size={65} />
-          </div>
         </div>
 
         <div className="auth-form-panel">
@@ -121,7 +111,7 @@ export default function Register() {
               GET STARTED
             </span>
 
-            <h2>Create Account</h2>
+            <h2>Create your account</h2>
 
             <p>
               Fill in your details to create your vault.
@@ -129,7 +119,7 @@ export default function Register() {
           </div>
 
           {error && (
-            <div className="error-message">
+            <div className="error-message" role="alert">
               {error}
             </div>
           )}
