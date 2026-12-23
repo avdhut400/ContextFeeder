@@ -1,4 +1,3 @@
-
 import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 
@@ -9,11 +8,11 @@ import {
   Eye,
   EyeOff,
   ArrowRight,
-  Sparkles,
   ShieldCheck
 } from "lucide-react";
 
 import { useAuth } from "../context/AuthContext.jsx";
+import "./Auth.css";
 
 export default function Login() {
   const { login } = useAuth();
@@ -55,7 +54,7 @@ export default function Login() {
   };
 
   return (
-    <main className="auth-page">
+    <main className="auth-page auth-v2">
 
       {/* Branding */}
       <div className="auth-brand">
@@ -73,10 +72,8 @@ export default function Login() {
 
         {/* Left Panel */}
         <div className="auth-visual">
-          <div className="auth-visual-glow" />
 
           <span className="auth-eyebrow">
-            <Sparkles size={15} />
             YOUR KNOWLEDGE. YOUR CONTROL.
           </span>
 
@@ -101,12 +98,6 @@ export default function Login() {
             <ShieldCheck size={20} />
             <span>Your personal knowledge space</span>
           </div>
-
-          <div className="auth-decoration">
-            <div className="auth-orbit orbit-one" />
-            <div className="auth-orbit orbit-two" />
-            <Brain size={65} />
-          </div>
         </div>
 
         {/* Login Form */}
@@ -117,7 +108,7 @@ export default function Login() {
               WELCOME BACK
             </span>
 
-            <h2>Sign in</h2>
+            <h2>Sign in to your account</h2>
 
             <p>
               Enter your credentials to access your vault.
@@ -125,7 +116,7 @@ export default function Login() {
           </div>
 
           {error && (
-            <div className="error-message">
+            <div className="error-message" role="alert">
               {error}
             </div>
           )}
