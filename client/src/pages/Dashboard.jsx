@@ -1,4 +1,3 @@
-
 import { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
 
@@ -17,6 +16,7 @@ import { useAuth } from "../context/AuthContext.jsx";
 import { getConversations } from "../services/chatService.js";
 import { getMemories } from "../services/memoryService.js";
 import { getGraphs } from "../services/graphService.js";
+import "./Dashboard.css";
 
 export default function Dashboard() {
   const navigate = useNavigate();
@@ -83,32 +83,28 @@ export default function Dashboard() {
       description: "Import and organize your AI conversations.",
       icon: MessageSquare,
       path: "/conversations",
-      color: "#38bdf8",
-      count: stats.conversations
+      color: "#38bdf8"
     },
     {
       title: "Memories",
       description: "Explore your extracted knowledge and facts.",
       icon: Brain,
       path: "/memories",
-      color: "#a78bfa",
-      count: stats.memories
+      color: "#a78bfa"
     },
     {
       title: "Context Graph",
       description: "Visualize relationships between your memories.",
       icon: Network,
       path: "/graphs",
-      color: "#34d399",
-      count: stats.graphs
+      color: "#34d399"
     },
     {
       title: "Export Context",
       description: "Download knowledge as Markdown, JSON or DOCX.",
       icon: Download,
       path: "/export",
-      color: "#fbbf24",
-      count: null
+      color: "#fbbf24"
     }
   ];
 
@@ -194,14 +190,6 @@ export default function Dashboard() {
 
                 <h3>{feature.title}</h3>
                 <p>{feature.description}</p>
-
-                {feature.count !== null && (
-                  <span className="feature-count">
-                    {loading
-                      ? "Loading..."
-                      : `${feature.count} available`}
-                  </span>
-                )}
               </button>
             );
           })}
