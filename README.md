@@ -116,6 +116,34 @@ in the terminal to stop the development servers.
 
 ---
 
+## Database Design (ER Diagram)
+
+The application uses MongoDB with Mongoose ODM to manage its database structure. It consists of four primary collections:
+
+- **User:** Stores user information, including name, email, and encrypted password.
+- **Conversation:** Stores imported conversations, their source, original content, and processing status.
+- **Memory:** Stores extracted information such as facts, summaries, technical details, preferences, decisions, and tasks.
+- **ContextGraph:** Stores knowledge graph information, including nodes, edges, and relationships between memories.
+
+### Entity Relationships
+
+- One User can have multiple Conversations.
+- One User can have multiple Memories.
+- One User can have multiple ContextGraphs.
+- One Conversation can be associated with multiple Memories.
+- One Conversation can be associated with multiple ContextGraphs.
+- ContextGraph nodes can reference Memory documents.
+
+### ER Diagram
+
+[View Interactive Database ER Diagram](PASTE_YOUR_MERMAID_LINK_HERE)
+
+**Database:** MongoDB  
+**ODM:** Mongoose  
+**Relationship Management:** ObjectId References and Embedded Documents
+
+---
+
 ## 🧪 Testing
 
 - Use Postman to test backend API endpoints.
